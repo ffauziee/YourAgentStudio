@@ -1,0 +1,44 @@
+node_modules/
+dist/
+
+# Test artifacts
+coverage/
+test-results/
+playwright-report/
+.vitest/
+
+# Local agent settings and credentials
+.codex/
+.gemini/
+.antigravity/
+.agents/
+.claude/
+.npmrc
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+auth.json
+
+# Local runtime data and backups
+/layout.json
+/layout.backup.json
+/suspended-hooks.json
+/hooks.json
+*.log
+*.sqlite
+*.sqlite3
+*.db
+*.sqlite-wal
+*.sqlite-shm
+*.jsonl
+*.bak-*
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+docs/superpowers

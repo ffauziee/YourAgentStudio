@@ -1,0 +1,4 @@
+# Omit internal notes from source archives while retaining them in the workspace.
+/AGENTS.md export-ignore
+/docs/plans export-ignore
+/docs/superpowers export-ignore

@@ -1,0 +1,865 @@
+{
+  "cols": 38,
+  "rows": 26,
+  "walkable": [
+    "######################################",
+    "######################################",
+    "######################################",
+    "######################################",
+    "######################################",
+    "##......###................##......###",
+    "#.........#..###..###..###..#.####.###",
+    "#.........#.................#......###",
+    "#...####..#.................#........#",
+    "#..######.#.................#.####...#",
+    "#.........#..###..###..###..#........#",
+    "##..................................##",
+    "#....................................#",
+    "#....................................#",
+    "#....................................#",
+    "#...........######.............#####.#",
+    "#########...######..########........##",
+    "#..#####......##.....####.......##...#",
+    "#....................................#",
+    "#.....................###.....#....#.#",
+    "#....#.......###..............#....#.#",
+    "#....#......####.....#####...#.......#",
+    "#....#.........#....#######..#...#...#",
+    "##.......#...................##..#..##",
+    "#....................................#",
+    "######################################"
+  ],
+  "desks": [
+    {
+      "index": 0,
+      "deskCol": 13,
+      "deskRow": 6,
+      "seat": {
+        "col": 14,
+        "row": 7
+      },
+      "visit": {
+        "col": 16,
+        "row": 7
+      }
+    },
+    {
+      "index": 1,
+      "deskCol": 18,
+      "deskRow": 6,
+      "seat": {
+        "col": 19,
+        "row": 7
+      },
+      "visit": {
+        "col": 21,
+        "row": 7
+      }
+    },
+    {
+      "index": 2,
+      "deskCol": 23,
+      "deskRow": 6,
+      "seat": {
+        "col": 24,
+        "row": 7
+      },
+      "visit": {
+        "col": 26,
+        "row": 7
+      }
+    },
+    {
+      "index": 3,
+      "deskCol": 13,
+      "deskRow": 10,
+      "seat": {
+        "col": 14,
+        "row": 11
+      },
+      "visit": {
+        "col": 16,
+        "row": 11
+      }
+    },
+    {
+      "index": 4,
+      "deskCol": 18,
+      "deskRow": 10,
+      "seat": {
+        "col": 19,
+        "row": 11
+      },
+      "visit": {
+        "col": 21,
+        "row": 11
+      }
+    },
+    {
+      "index": 5,
+      "deskCol": 23,
+      "deskRow": 10,
+      "seat": {
+        "col": 24,
+        "row": 11
+      },
+      "visit": {
+        "col": 26,
+        "row": 11
+      }
+    }
+  ],
+  "tileSize": 16,
+  "furniture": [
+    {
+      "id": "wb-1",
+      "kind": "whiteboard",
+      "col": 2,
+      "row": 4,
+      "width": 3,
+      "height": 1
+    },
+    {
+      "id": "wb-2",
+      "kind": "whiteboard",
+      "col": 6,
+      "row": 4,
+      "width": 3,
+      "height": 1
+    },
+    {
+      "id": "tree-nw",
+      "kind": "potted_tree",
+      "col": 1,
+      "row": 5,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "id": "files",
+      "kind": "binder_cabinet",
+      "col": 8,
+      "row": 5,
+      "width": 2,
+      "height": 1
+    },
+    {
+      "id": "plan-table",
+      "kind": "planning_table",
+      "col": 4,
+      "row": 8,
+      "width": 4,
+      "height": 2
+    },
+    {
+      "id": "plan-left",
+      "kind": "coral_chair",
+      "col": 3,
+      "row": 9,
+      "facing": "east",
+      "width": 1,
+      "height": 1
+    },
+    {
+      "id": "plan-right",
+      "kind": "coral_chair",
+      "col": 8,
+      "row": 9,
+      "facing": "west",
+      "width": 1,
+      "height": 1
+    },
+    {
+      "id": "plan-plant",
+      "kind": "bonsai",
+      "col": 1,
+      "row": 11,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "id": "entry",
+      "kind": "extinguisher",
+      "col": 10,
+      "row": 10,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "id": "desk-0",
+      "kind": "desk",
+      "col": 13,
+      "row": 6,
+      "deskIndex": 0,
+      "width": 3,
+      "height": 1
+    },
+    {
+      "id": "desk-1",
+      "kind": "desk",
+      "col": 18,
+      "row": 6,
+      "deskIndex": 1,
+      "width": 3,
+      "height": 1
+    },
+    {
+      "id": "desk-2",
+      "kind": "desk",
+      "col": 23,
+      "row": 6,
+      "deskIndex": 2,
+      "width": 3,
+      "height": 1
+    },
+    {
+      "id": "desk-3",
+      "kind": "desk",
+      "col": 13,
+      "row": 10,
+      "deskIndex": 3,
+      "width": 3,
+      "height": 1
+    },
+    {
+      "id": "desk-4",
+      "kind": "desk",
+      "col": 18,
+      "row": 10,
+      "deskIndex": 4,
+      "width": 3,
+      "height": 1
+    },
+    {
+      "id": "desk-5",
+      "kind": "desk",
+      "col": 23,
+      "row": 10,
+      "deskIndex": 5,
+      "width": 3,
+      "height": 1
+    },
+    {
+      "id": "tree-dev",
+      "kind": "potted_tree",
+      "col": 28,
+      "row": 10,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "id": "dev-green",
+      "kind": "cactus",
+      "col": 27,
+      "row": 5,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "id": "qa-bench-1",
+      "kind": "qa_bench",
+      "col": 30,
+      "row": 6,
+      "width": 4,
+      "height": 1
+    },
+    {
+      "id": "server-rack",
+      "kind": "server_rack",
+      "col": 35,
+      "row": 5,
+      "width": 2,
+      "height": 3
+    },
+    {
+      "id": "qa-led",
+      "kind": "qa_led_pillar",
+      "col": 28,
+      "row": 9,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "id": "qa-bench-2",
+      "kind": "qa_bench",
+      "col": 30,
+      "row": 9,
+      "width": 4,
+      "height": 1
+    },
+    {
+      "id": "qa-plant",
+      "kind": "plant",
+      "col": 36,
+      "row": 11,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "id": "fridge",
+      "kind": "beverage_fridge",
+      "col": 1,
+      "row": 16,
+      "width": 2,
+      "height": 1
+    },
+    {
+      "id": "coffee-bar",
+      "kind": "coffee_bar",
+      "col": 3,
+      "row": 16,
+      "width": 5,
+      "height": 2
+    },
+    {
+      "id": "water",
+      "kind": "water_cooler",
+      "col": 8,
+      "row": 16,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "id": "coffee-tree",
+      "kind": "potted_tree",
+      "col": 1,
+      "row": 23,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "id": "breakfast",
+      "kind": "cafe_table",
+      "col": 5,
+      "row": 21,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "id": "stool-a",
+      "kind": "cafe_chair",
+      "col": 5,
+      "row": 20,
+      "facing": "south",
+      "width": 1,
+      "height": 1
+    },
+    {
+      "id": "stool-b",
+      "kind": "cafe_chair",
+      "col": 5,
+      "row": 22,
+      "facing": "north",
+      "width": 1,
+      "height": 1
+    },
+    {
+      "id": "coffee-plant",
+      "kind": "plant",
+      "col": 9,
+      "row": 23,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "id": "copy",
+      "kind": "photocopier",
+      "col": 12,
+      "row": 16,
+      "width": 2,
+      "height": 1
+    },
+    {
+      "id": "stock",
+      "kind": "boxes",
+      "col": 14,
+      "row": 16,
+      "width": 2,
+      "height": 2
+    },
+    {
+      "id": "guest-cabinet",
+      "kind": "display_cabinet",
+      "col": 16,
+      "row": 16,
+      "width": 2,
+      "height": 1
+    },
+    {
+      "id": "guest-desk",
+      "kind": "drawer_desk",
+      "col": 13,
+      "row": 20,
+      "width": 3,
+      "height": 2
+    },
+    {
+      "id": "guest-chair",
+      "kind": "blue_swivel_chair",
+      "col": 15,
+      "row": 22,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "id": "guest-bonsai",
+      "kind": "bonsai",
+      "col": 12,
+      "row": 21,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "id": "tree-lounge",
+      "kind": "potted_tree",
+      "col": 20,
+      "row": 16,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "id": "guest-sofa",
+      "kind": "blue_sofa",
+      "col": 21,
+      "row": 16,
+      "width": 4,
+      "height": 2
+    },
+    {
+      "id": "bookshelf",
+      "kind": "bookshelf",
+      "col": 25,
+      "row": 16,
+      "width": 3,
+      "height": 1
+    },
+    {
+      "id": "coffee-table",
+      "kind": "coffee_table",
+      "col": 22,
+      "row": 19,
+      "width": 3,
+      "height": 1
+    },
+    {
+      "id": "couch",
+      "kind": "couch",
+      "col": 21,
+      "row": 21,
+      "width": 5,
+      "height": 2
+    },
+    {
+      "id": "lava-lamp",
+      "kind": "lava_lamp",
+      "col": 26,
+      "row": 22,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "id": "plant-mid",
+      "kind": "plant",
+      "col": 20,
+      "row": 22,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "id": "pet-bed",
+      "kind": "pet_bed",
+      "col": 30,
+      "row": 19,
+      "facing": "west",
+      "width": 1,
+      "height": 2
+    },
+    {
+      "id": "cat-tree",
+      "kind": "cat_tree",
+      "col": 32,
+      "row": 17,
+      "width": 2,
+      "height": 1
+    },
+    {
+      "id": "pet-bowls",
+      "kind": "pet_bowls",
+      "col": 35,
+      "row": 19,
+      "facing": "west",
+      "width": 1,
+      "height": 2
+    },
+    {
+      "id": "pet-toys",
+      "kind": "pet_toys",
+      "col": 33,
+      "row": 22,
+      "facing": "east",
+      "width": 1,
+      "height": 2
+    },
+    {
+      "id": "tree-pet",
+      "kind": "potted_tree",
+      "col": 36,
+      "row": 16,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "id": "pet-plant",
+      "kind": "cactus",
+      "col": 30,
+      "row": 23,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "id": "plant-se",
+      "kind": "plant",
+      "col": 36,
+      "row": 23,
+      "width": 1,
+      "height": 1
+    }
+  ],
+  "partitions": [
+    {
+      "col": 10,
+      "row": 5,
+      "width": 1,
+      "length": 5,
+      "height": 10,
+      "glass": true
+    },
+    {
+      "col": 28,
+      "row": 5,
+      "width": 1,
+      "length": 4,
+      "height": 10,
+      "glass": true
+    },
+    {
+      "col": 12,
+      "row": 15,
+      "width": 6,
+      "length": 1,
+      "height": 7,
+      "glass": false
+    },
+    {
+      "col": 31,
+      "row": 15,
+      "width": 5,
+      "length": 1,
+      "height": 7,
+      "glass": false
+    },
+    {
+      "col": 29,
+      "row": 21,
+      "width": 1,
+      "length": 3,
+      "height": 6,
+      "glass": false
+    }
+  ],
+  "planningSlots": [
+    {
+      "col": 6,
+      "row": 7
+    },
+    {
+      "col": 3,
+      "row": 5
+    },
+    {
+      "col": 7,
+      "row": 5
+    },
+    {
+      "col": 4,
+      "row": 7
+    },
+    {
+      "col": 5,
+      "row": 10
+    },
+    {
+      "col": 7,
+      "row": 10
+    }
+  ],
+  "qaSlots": [
+    {
+      "col": 30,
+      "row": 7
+    },
+    {
+      "col": 32,
+      "row": 7
+    },
+    {
+      "col": 34,
+      "row": 7
+    },
+    {
+      "col": 30,
+      "row": 10
+    },
+    {
+      "col": 32,
+      "row": 10
+    },
+    {
+      "col": 35,
+      "row": 9
+    }
+  ],
+  "coffeeSlots": [
+    {
+      "col": 4,
+      "row": 18
+    },
+    {
+      "col": 6,
+      "row": 18
+    },
+    {
+      "col": 8,
+      "row": 17
+    },
+    {
+      "col": 2,
+      "row": 17
+    }
+  ],
+  "loungeSitSlots": [
+    {
+      "col": 22,
+      "row": 18
+    },
+    {
+      "col": 24,
+      "row": 18
+    },
+    {
+      "col": 22,
+      "row": 20
+    },
+    {
+      "col": 24,
+      "row": 20
+    }
+  ],
+  "petPlaySlots": [
+    {
+      "col": 31,
+      "row": 24
+    },
+    {
+      "col": 31,
+      "row": 22
+    },
+    {
+      "col": 31,
+      "row": 19
+    }
+  ],
+  "petSpots": [
+    {
+      "col": 31,
+      "row": 19
+    },
+    {
+      "col": 28,
+      "row": 21
+    },
+    {
+      "col": 29,
+      "row": 20
+    },
+    {
+      "col": 34,
+      "row": 18
+    },
+    {
+      "col": 34,
+      "row": 19
+    },
+    {
+      "col": 32,
+      "row": 22
+    }
+  ],
+  "petRoamWaypoints": [
+    {
+      "col": 31,
+      "row": 19
+    },
+    {
+      "col": 28,
+      "row": 21
+    },
+    {
+      "col": 29,
+      "row": 20
+    },
+    {
+      "col": 34,
+      "row": 18
+    },
+    {
+      "col": 34,
+      "row": 19
+    },
+    {
+      "col": 32,
+      "row": 22
+    },
+    {
+      "col": 2,
+      "row": 9
+    },
+    {
+      "col": 9,
+      "row": 11
+    },
+    {
+      "col": 11,
+      "row": 8
+    },
+    {
+      "col": 17,
+      "row": 9
+    },
+    {
+      "col": 24,
+      "row": 8
+    },
+    {
+      "col": 29,
+      "row": 8
+    },
+    {
+      "col": 33,
+      "row": 8
+    },
+    {
+      "col": 28,
+      "row": 14
+    },
+    {
+      "col": 8,
+      "row": 19
+    },
+    {
+      "col": 11,
+      "row": 21
+    },
+    {
+      "col": 18,
+      "row": 18
+    },
+    {
+      "col": 26,
+      "row": 19
+    }
+  ],
+  "petInteractions": [
+    {
+      "id": "cat-tree",
+      "furnitureKind": "cat_tree",
+      "furnitureTile": {
+        "col": 32,
+        "row": 17
+      },
+      "standTile": {
+        "col": 32,
+        "row": 18
+      },
+      "species": "cat",
+      "modes": [
+        "scratch",
+        "perch"
+      ]
+    },
+    {
+      "id": "pet-bed",
+      "furnitureKind": "pet_bed",
+      "furnitureTile": {
+        "col": 30,
+        "row": 19
+      },
+      "standTile": {
+        "col": 29,
+        "row": 20
+      },
+      "species": "both",
+      "modes": [
+        "bed_nap"
+      ]
+    },
+    {
+      "id": "pet-bowls",
+      "furnitureKind": "pet_bowls",
+      "furnitureTile": {
+        "col": 35,
+        "row": 19
+      },
+      "standTile": {
+        "col": 34,
+        "row": 19
+      },
+      "species": "both",
+      "modes": [
+        "eat"
+      ]
+    },
+    {
+      "id": "pet-toys",
+      "furnitureKind": "pet_toys",
+      "furnitureTile": {
+        "col": 33,
+        "row": 22
+      },
+      "standTile": {
+        "col": 32,
+        "row": 23
+      },
+      "species": "dog",
+      "modes": [
+        "play"
+      ]
+    }
+  ],
+  "zones": {
+    "planning": {
+      "minCol": 1,
+      "maxCol": 10,
+      "minRow": 5,
+      "maxRow": 14
+    },
+    "dev": {
+      "minCol": 11,
+      "maxCol": 27,
+      "minRow": 5,
+      "maxRow": 14
+    },
+    "qa": {
+      "minCol": 28,
+      "maxCol": 36,
+      "minRow": 5,
+      "maxRow": 14
+    },
+    "lounge": {
+      "minCol": 1,
+      "maxCol": 36,
+      "minRow": 15,
+      "maxRow": 24
+    }
+  }
+}
